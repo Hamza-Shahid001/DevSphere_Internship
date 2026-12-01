@@ -1,6 +1,6 @@
 # Basic AI Logic System
 
-A small, rule-based "AI" console application written in Python. It offers a movie recommender, an activity recommender, a weather advisor, and a keyword-based chatbot, all driven by `if`/`else` logic and lookup tables. It was built as a Week 1 exercise for the DevSphere Internship to demonstrate AI basics and core Python concepts.
+A small, rule-based "AI" console application written in Python. It offers a movie recommender, an activity recommender, a weather advisor, and a keyword-based chatbot, all driven by `if`/`else` logic and lookup tables. It was built as a Task 1 exercise for the DevSphere Internship to demonstrate AI basics and core Python concepts.
 
 ## Features
 
@@ -78,7 +78,7 @@ How are you feeling right now?
 ## Project Structure
 
 ```
-Week_1/
+Task_1/
 ├── main.py      # The entire application
 └── README.md    # This file
 ```
@@ -106,5 +106,5 @@ Week_1/
 - There are no automated tests.
 
 ## Author
-
-DevSphere Internship, Week 1.
+Muhammad Hamza Shahid
+DevSphere Internship, Task 1.
