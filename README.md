@@ -15,8 +15,6 @@ DevSphere_Internship/
 ├── Task_3/
 │   ├── main.py      # Basic ML Implementation (Iris dataset, Decision Tree)
 │   └── README.md    # Details for the Task 3 project
-<<<<<<< HEAD
-=======
 ├── Task_4/
 │   ├── main.py      # Neural Network from Scratch (NumPy, two-moons dataset)
 │   └── README.md    # Details for the Task 4 project
@@ -31,10 +29,9 @@ DevSphere_Internship/
 | 1 | [`Task_1/`](Task_1/) | AI Basics + Python | A console app with a movie recommender, activity recommender, weather advisor, and keyword chatbot, built on `if`/`else` rules and dictionary lookups. See [`Task_1/README.md`](Task_1/README.md). |
 | 2 | [`Task_2/`](Task_2/) | Search Algorithms | An interactive console app where you build your own list, then search it with Linear and Binary Search, trace each step, and run a performance benchmark. See [`Task_2/README.md`](Task_2/README.md). |
 | 3 | [`Task_3/`](Task_3/) | Machine Learning Intro | A basic ML pipeline that loads the Iris dataset, trains a Decision Tree classifier, predicts flower species on unseen data, and shows accuracy, a confusion matrix and a classification report. See [`Task_3/README.md`](Task_3/README.md). |
-<<<<<<< HEAD
-=======
+
 | 4 | [`Task_4/`](Task_4/) | Neural Networks | A small neural network built from scratch with NumPy. It trains by gradient descent with hand-written backpropagation to separate two interleaving half-moon groups of points, then reports accuracy and predicts new points. See [`Task_4/README.md`](Task_4/README.md). |
->>>>>>> 006b635 (Adding Task_4 & updating .gitignore)
+
 
 ## Requirements
 
@@ -80,7 +77,6 @@ cd Task_4
 python main.py
 ```
 
->>>>>>> 006b635 (Adding Task_4 & updating .gitignore)
 On Windows you can also use `py main.py`.
 
 ## Author
